@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <title>Cielo-Maquetación</title>
+</head>
+
+<body>
+    <!-- DIV NAVBAR -->
+    <div>
+        <nav class="navbar bg-body-tertiary fixed-top">
+            <div class="container-fluid">
+
+                <!-- Logo -->
+                <a class="navbar-brand" href="#">Logo</a>
+
+                <!-- Derecha: lupa + botón -->
+                <div class="ms-auto d-flex align-items-center gap-3">
+
+                    <!-- Lupa -->
+                    <a href="#" class="text-decoration-none text-dark fs-5 d-flex align-items-center">
+                        <i class="bi bi-search"></i>
+                    </a>
+
+                    <!-- Deslizar-->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+
+                <!-- Offcanvas -->
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar"
+                    aria-labelledby="offcanvasNavbarLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Servicios</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Fotografía</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Edición</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+
+    <!-- DIV 2-->
+    <div class="container-fluid mt-5 mb-5">
+        <div class="py-5 bg-white container">
+            <div class="row align-items-center g-4">
+
+                <!-- Imagen izquierda -->
+                <div class="col-12 col-lg-6 text-center text-lg-start">
+                    <img src="imagenes/foto1.jpg" alt="Fotógrafo" class="img-fluid" style="max-height:420px;">
+                </div>
+
+                <!-- Texto derecha -->
+                <div class="col-12 col-lg-6">
+                    <h1 class="fw-light text-secondary lh-sm" style="letter-spacing:2px;">
+                        I CAPTURE<br>
+                        YOUR MEMORIES<br>
+                        FOREVER
+                    </h1>
+
+                    <a href="#" class="btn btn-warning px-4 py-2 mt-2">
+                        GET IN TOUCH
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- DIV 3-->
+    <div class="container-fluid mt-5 mb-5">
+        <div class="py-5 bg-white container">
+            <div class="row align-items-center g-4">
+
+                <!-- Texto izquierda -->
+                <div class="col-12 col-lg-6">
+                    <h1 class="fw-light text-secondary lh-sm" style="letter-spacing:3px;">
+                        I CLICK<br>
+                        HAPPINESS<br>
+                    </h1>
+
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente veniam sit cum nisi beatae in
+                        voluptatem, unde assumenda rem, optio, alias enim nemo ut minus numquam tenetur reiciendis
+                        cupiditate sed.</p>
+
+                    <a href="#" class="btn btn-warning px-4 py-2 mt-2">
+                        READ MORE
+                    </a>
+                </div>
+
+                <div class="col-12 col-lg-6">
+                    <div class="row g-3">
+
+                        <!-- Imagen grande (centrada hacia abajo como en tu maqueta) -->
+                        <div class="col-6 d-flex align-items-center">
+                            <img src="imagenes/foto2.jpeg" class="img-fluid rounded-4"
+                                style="height: 330px; width: 100%; object-fit: cover;" alt="Foto 1">
+                        </div>
+
+                        <!-- 2 imágenes apiladas -->
+                        <div class="col-6 d-flex flex-column justify-content-between">
+                            <img src="imagenes/foto3.jpeg" class="img-fluid rounded-4"
+                                style="height: 160px; width: 100%; object-fit: cover;" alt="Foto 2">
+
+                            <img src="imagenes/foto4.jpeg" class="img-fluid rounded-4 mt-3"
+                                style="height: 160px; width: 100%; object-fit: cover;" alt="Foto 3">
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- DIV 4-->
+    <div class="container-fluid mt-5 mb-5">
+        <div class="py-5 bg-white container">
+            <div class="row align-items-center g-4">
+
+                <!-- Imagen izquierda -->
+                <div class="col-12 col-lg-6 text-center text-lg-start">
+                    <img src="imagenes/foto5.jpg" alt="Fotógrafo" class="img-fluid" style="max-height:420px;">
+                </div>
+
+                <!-- Texto derecha -->
+                <div class="col-12 col-lg-6">
+                    <h1 class="fw-light text-secondary lh-sm" style="letter-spacing:2px;">
+                        ABOUT ME<br>
+                    </h1>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda expedita at saepe doloremque
+                        repellendus, asperiores velit maiores animi. Quo ea nisi est nostrum rem delectus harum incidunt
+                        dignissimos tempore labore.</p>
+
+                    <a href="#" class="btn btn-warning px-4 py-2 mt-2">
+                        READ MORE
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Div 5 -->
+    <style>
+        .collage {
+            display: grid;
+            /* SOn 6 columnas*/
+            grid-template-columns: 20% 30% 20% 30%;
+            gap: 4px;
+        }
+
+        .collage-img {
+            border-radius: 10px;
+            width: 100%;
+            height: 300px;
+        }
+    </style>
+    <div class="container-fluid mt-5 mb-5">
+        <h1 class="text-center">OUR GALLERY</h1>
+        <div class="collage">
+            <img class="img-fluid collage-img" src="imagenes/foto 6.jpeg" alt="1">
+            <img class="img-fluid collage-img" src="imagenes/foto7.jpeg" alt="2">
+            <img class="img-fluid collage-img" src="imagenes/foto8.jpeg" alt="3">
+            <img class="img-fluid collage-img" src="imagenes/foto9.jpeg" alt="4">
+            <img class="img-fluid collage-img" src="imagenes/foto10.jpeg" alt="5">
+            <img class="img-fluid collage-img" src="imagenes/foto11.jpeg" alt="6">
+            <img class="img-fluid collage-img" src="imagenes/foto12.jpeg" alt="7">
+            <img class="img-fluid collage-img" src="imagenes/foto13.jpeg" alt="8">
+        </div>
+    </div>
+
+    <!-- Div 6 -->
+    <div class="container-fluid mt-5 mb-5">
+        <div class="row align-items-center g-5">
+
+            <!-- Izquierda: título + acordeón -->
+            <div class="col-12 col-lg-6">
+                <h2 class="fw-light text-secondary mb-4" style="letter-spacing:2px;">
+                    LATEST FAQS
+                </h2>
+
+                <div class="accordion" id="faqAccordion">
+
+                    <div class="accordion-item border-0 mb-3"
+                        style="background:#f5f5f5; border-radius:12px; overflow:hidden;">
+                        <h2 class="accordion-header" id="faq1h">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1"
+                                style="background:#f5f5f5;">
+                                Lorem Ipsum is simply dummy text of the printing
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse show" aria-labelledby="faq1h"
+                            data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum
+                                has been the
+                                industry's standard dummy text ever since the 1500s.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 mb-3"
+                        style="background:#f5f5f5; border-radius:12px; overflow:hidden;">
+                        <h2 class="accordion-header" id="faq2h">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2"
+                                style="background:#f5f5f5;">
+                                Lorem Ipsum is simply dummy text of the printing
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" aria-labelledby="faq2h"
+                            data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                Contenido del FAQ 2…
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 mb-3"
+                        style="background:#f5f5f5; border-radius:12px; overflow:hidden;">
+                        <h2 class="accordion-header" id="faq3h">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3"
+                                style="background:#f5f5f5;">
+                                Lorem Ipsum is simply dummy text of the printing
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" aria-labelledby="faq3h"
+                            data-bs-parent="#faqAccordion">
+                            <div class="accordion-body text-secondary">
+                                Contenido del FAQ 3…
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Derecha: imagen -->
+            <div class="col-12 col-lg-6 text-center text-lg-end">
+                <img src="imagenes/foto14.jpg" alt="FAQ" class="img-fluid" style="max-height:420px;">
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Div 6 -->
+    <div class="container-fluid mt-5 mb-5">
+        <!-- Título -->
+        <div class="text-center mb-5">
+            <h2 class="fw-light text-secondary" style="letter-spacing:2px;">
+                MY BLOG
+            </h2>
+        </div>
+
+        <!-- Cards -->
+        <div class="row justify-content-center align-items-center g-5">
+
+            <!-- Blog 1 -->
+            <div class="col-12 col-md-5 d-flex align-items-center">
+
+                <img src="imagenes/foto15.jpg" class="img-fluid rounded-4 me-4"
+                    style="width: 200px; height: 200px; object-fit: cover;" alt="Blog 1">
+
+                <div>
+                    <h5 class="fw-semibold">Lorem Ipsum Simply</h5>
+                    <p class="text-secondary small">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                    </p>
+                    <a href="#" class="text-decoration-none text-dark small">
+                        READ MORE
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Blog 2 -->
+            <div class="col-12 col-md-5 d-flex align-items-center">
+
+                <img src="imagenes/foto16.jpg" class="img-fluid rounded-4 me-4"
+                    style="width: 200px; height: 200px; object-fit: cover;" alt="Blog 2">
+
+                <div>
+                    <h5 class="fw-semibold">Lorem Ipsum Simply</h5>
+                    <p class="text-secondary small">
+                        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+                    </p>
+                    <a href="#" class="text-decoration-none text-dark small">
+                        READ MORE
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Div 7 -->
+    <div class="container text-center container-fluid mt-5 mb-5">
+        <!-- Título -->
+        <h3 class="fw-light mb-3">Newsletter Subscription</h3>
+
+        <p class="text-secondary mb-4">
+            Stay up-to-date with our weekly release schedule and important announcements
+        </p>
+
+        <!-- Input + Botón -->
+        <div class="row justify-content-center mb-4">
+            <div class="col-12 col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Your Email Address...">
+                    <button class="btn" style="background:#d8c38f; color:#333;">
+                        SUBSCRIBE NOW!
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Links -->
+        <div class="d-flex justify-content-center flex-wrap gap-4 mb-4 small text-uppercase">
+            <a href="#" class="text-dark text-decoration-none">Home</a>
+            <a href="#" class="text-dark text-decoration-none">Portfolio</a>
+            <a href="#" class="text-dark text-decoration-none">About Me</a>
+            <a href="#" class="text-dark text-decoration-none">Features</a>
+            <a href="#" class="text-dark text-decoration-none">Book a Session</a>
+            <a href="#" class="text-dark text-decoration-none">Blog</a>
+            <a href="#" class="text-dark text-decoration-none">Investment</a>
+            <a href="#" class="text-dark text-decoration-none">FAQ</a>
+            <a href="#" class="text-dark text-decoration-none">Contact</a>
+        </div>
+
+        <!-- Contact info -->
+        <div class="row text-center">
+
+            <div class="col-12 col-md-4 mb-3">
+                <i class="bi bi-envelope fs-4"></i>
+                <p class="small mt-2 mb-0">info@sample.com</p>
+            </div>
+
+            <div class="col-12 col-md-4 mb-3">
+                <i class="bi bi-geo-alt fs-4"></i>
+                <p class="small mt-2 mb-0">123 Dummy St. Ipsum, HI 0234</p>
+            </div>
+
+            <div class="col-12 col-md-4 mb-3">
+                <i class="bi bi-telephone fs-4"></i>
+                <p class="small mt-2 mb-0">+ 123 456 7890</p>
+            </div>
+
+        </div>
+    </div>
+
+    <div>
+        <footer class="bg-dark text-white py-3">
+            <div class="container d-flex justify-content-between align-items-center">
+
+                <!-- Texto izquierda -->
+                <p class="mb-0 small">
+                    © 2026 Just in time. All Rights Reserved.
+                </p>
+
+                <!-- Iconos derecha -->
+                <div class="d-flex gap-3">
+                    <a href="#" class="text-white">
+                        <i class="bi bi-facebook"></i>
+                    </a>
+                    <a href="#" class="text-white">
+                        <i class="bi bi-twitter"></i>
+                    </a>
+                    <a href="#" class="text-white">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="#" class="text-white">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
